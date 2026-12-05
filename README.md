@@ -2,10 +2,10 @@
 
 **Ansys Zemax OpticStudio • LTspice Cosimulation • Raspberry Pi BME280 Telemetry • Python**
 
-[![Zemax OpticStudio](https://shields.io)](#)
-[![LTspice](https://shields.io)](#)
-[![Python](https://shields.io)](#)
-[![Status](https://shields.io)](#)
+![Zemax OpticStudio](https://img.shields.io/badge/Ansys_Zemax-OpticStudio-blue.svg)
+![LTspice](https://img.shields.io/badge/LTspice-SPICE_Cosimulation-orange.svg)
+![Python](https://img.shields.io/badge/Python-3.8%2B-green.svg)
+![Status](https://img.shields.io/badge/Status-Approved-brightgreen.svg)
 
 ---
 
@@ -93,4 +93,4 @@ python analyze_transceiver.py
 ## 5. Full Electro-Optics Engineering Portfolio
 For complete optical design reports, acceptance test procedure (ATP) logs, thermal wavefront analyses, and multi-system validation documentation across additional projects, view the full portfolio:
 
-* **[Engineering Portfolio – Genady Tabachnik (Google Docs)](https://google.com)**
+* **[Engineering Portfolio – Genady Tabachnik (Google Docs)](https://https://google.com)**
