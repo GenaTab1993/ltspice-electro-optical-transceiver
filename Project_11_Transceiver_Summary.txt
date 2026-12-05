@@ -1,0 +1,30 @@
+====================================================================
+  PROJECT 11: ELECTRO-OPTICAL TRANSCEIVER VALIDATION SUMMARY
+====================================================================
+Source Dataset            : Project_11_ElectroOptical_Transceiver - No Saturation + Transimpedance Gain.txt
+Ambient Lab Temp (BME280) : 24.43 degC (Raspberry Pi 3 I2C 0x77)
+Optical Link Wavelength   : 632.8 nm (Zemax Doublet + Field Flattener)
+Simulation Window         : 0.00 us to 5.00 us (1285 samples)
+--------------------------------------------------------------------
+1. TRANSMITTER STAGE (MOSFET DRIVER + RC SNUBBER)
+--------------------------------------------------------------------
+Laser Off-State Leakage   : 0.02 nA
+Laser Peak Drive Current  : 221.72 mA
+Laser 10%-90% Rise Time   : 3.64 ns (Damped, zero overshoot)
+--------------------------------------------------------------------
+2. OPTICAL CHANNEL & PIN PHOTODIODE DETECTOR
+--------------------------------------------------------------------
+Incident Optical Power    : 713.95 uW (post-92% lens & coupling)
+Peak Photocurrent (I_ph)  : 299.86 uA
+DC Dark Offset at Output  : -20.00 mV (at 24.43 degC)
+--------------------------------------------------------------------
+3. RECEIVER STAGE (HIGH-SPEED LT1818 TIA, Rf = 10 kOhm, Cf = 1.5 pF)
+--------------------------------------------------------------------
+Passband TIA Gain (AC)    : 80.00 dBOhm (10.0 kOhm)
+Closed-Loop -3dB Cutoff   : 10.61 MHz (Step-resp est: 12.25 MHz)
+Peak Output Voltage       : -2.995 V
+Net Output Pulse Swing    : 2.975 V (Theoretical: 2.999 V)
+End-to-End Link Gain      : 13.42 V/A
+Receiver 10%-90% Rise Time: 28.56 ns
+Tx-to-Rx Propagation Delay: 11.81 ns (50%-to-50%)
+====================================================================
